@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>arXiv digest · 2026-12-24</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔭</text></svg>">
+<script>
+window.MathJax = {
+  tex: {inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\\]"]], processEscapes: true},
+  options: {ignoreHtmlClass: ".*|", processHtmlClass: "arithmatex"}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head><body>
+<header><a href="index.html" class="home">arXiv digest</a><nav><a href="2026-12-23.html">← 2026-12-23</a><a href="index.html">all</a><a href="2026-12-25.html">2026-12-25 →</a></nav></header>
+<main><h1 id="arxiv-digest-thursday-24-december-2026">arXiv digest — Thursday 24 December 2026</h1>
+<p>61 papers announced in your categories · 38 ranked on abstracts (31 from astro-ph.GA, 7 promoted from 30 titles in astro-ph.CO, astro-ph.IM, astro-ph.SR).</p>
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20note&amp;body=%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">💬 Leave a note for the agent</a></small></p>
+<h2 id="top-picks">Top picks</h2>
+<h3 id="1-evolution-in-the-uv-optical-spectra-of-the-little-red-dots">1. Evolution in the UV-optical spectra of the Little Red Dots</h3>
+<p><em>Thaisa Storchi-Bergmann, Suresh Parekh, Rogerio Riffel, Bruna L. de Castro Araujo, Augusto E. Lassen, Gabriel R. Hauschild-Roier et al.</em> · <code>astro-ph.GA</code> · <code>astro-ph.CO</code> · <a href="https://arxiv.org/abs/2612.38766">arXiv</a> · <a href="https://arxiv.org/pdf/2612.38766">PDF</a> · <a href="https://github.com/sureshparekh/LRD-fitting">💻 code/data</a></p>
+<blockquote>
+<p><strong>Why it was picked:</strong> Spectral synthesis of stacked JWST/NIRSpec PRISM spectra of 78 little red dots, including a young starburst component, but mainly AGN-focused. — score <strong>5.8</strong> (you 6/10 · field 5/10)</p>
+</blockquote>
+<p><strong>TL;DR.</strong> The authors stack 78 JWST/PRISM spectra of Little Red Dots (LRDs) into five bins of optical-to-Balmer-limit flux ratio and fit starburst, "black hole star" (BH⋆) and accretion-disk components. They argue the sequence is evolutionary, from a BH⋆-dominated phase to an AGN-like one, rather than just differing host contributions [Abstract, p. 1; §1, p. 2].</p>
+<h4 id="main-question">Main question</h4>
+<p>Are the different LRD spectral types explained by varying host-galaxy contributions, as other works argue, or by evolution of the central source [§1, p. 2; §6, p. 8]? This bears on how early black holes grow and what their "V-shaped" UV-optical spectra are made of [§1, p. 1].</p>
+<h4 id="data-method">Data &amp; method</h4>
+<ul>
+<li><strong>Data:</strong> 124 LRD PRISM spectra and line measurements from de Graaff et al. (2026). Removing duplicates, S/N &lt; 2.5 objects and normalization or coverage failures leaves 78, at <span class="arithmatex">\(2 \le z \le 8.5\)</span> [§2, pp. 2–3].</li>
+<li><strong>Binning:</strong> <span class="arithmatex">\(F_{5500N}=F_{5500}/F_{3646}\)</span>, used as a Balmer-break measure. B1 to B5 run from strong to weak and contain 5, 5, 14, 29 and 25 objects. The bin edges are admittedly arbitrary [§3, pp. 3–4].</li>
+<li><strong>Fit to each mean spectrum</strong> (1300–9000 Å, or 1300–7000 Å for B2; lines masked) [§6.1, pp. 8–12]:</li>
+<li>Instantaneous-burst SSP (Starburst99 baseline; BC03, FSPS and M05 as checks).</li>
+<li>Blackbody BH⋆ (3000–5000 K) with a parametric Balmer-edge absorption (depth <span class="arithmatex">\(\tau_{\rm BL}\)</span>, edge wavelength <span class="arithmatex">\(\lambda_e\)</span>, width <span class="arithmatex">\(w\)</span>).</li>
+<li>Disk power law, <span class="arithmatex">\(F_\lambda\propto\lambda^{-7/3}\)</span>.</li>
+<li><strong>Dust:</strong> each component has its own SMC-like <span class="arithmatex">\(A_V\)</span>, with the AGN forced to satisfy <span class="arithmatex">\(A_V^{\rm AGN}\ge A_V^{\rm BH\star}+A_V^{\rm SB}\)</span> [§6.1.5, p. 12].</li>
+<li><strong>Optimization:</strong> grid search with non-negative least-squares amplitudes. Components are tested with a BIC that rescales <span class="arithmatex">\(\chi^2\)</span> by the bin's minimum reduced <span class="arithmatex">\(\chi^2\)</span> [§6.1.6, p. 12].</li>
+</ul>
+<h4 id="main-results">Main results</h4>
+<ol>
+<li>
+<p><strong>Emission lines track the break.</strong> Fig. 9 [p. 6] shows <span class="arithmatex">\(F_{5500N}\)</span> anticorrelating strongly with [O III]/H<span class="arithmatex">\(\beta\)</span> (<span class="arithmatex">\(r_s=-0.73\)</span>) and weakly with <span class="arithmatex">\(L_{\rm [O III]}\)</span> (<span class="arithmatex">\(-0.34\)</span>). It correlates with H<span class="arithmatex">\(\alpha\)</span>/H<span class="arithmatex">\(\beta\)</span> (0.45). Fig. 8 [p. 5] shows a correlation with <span class="arithmatex">\(L_{5100}\)</span> (0.54). At least 13 objects (17%) have broad-line absorption, mostly at high <span class="arithmatex">\(F_{5500N}\)</span> [§5, p. 7]. It is blueshifted except in the Cliff, MoM-BH*-1 and BlackTHUNDER, where it is systemic or slightly redshifted [§3.2, p. 6].</p>
+</li>
+<li>
+<p><strong>The decomposition changes monotonically or nearly so.</strong> This is the main result: Fig. 12 [p. 10] and Tab. 1 [p. 12] (SB99).</p>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Bin</th>
+<th>BH⋆</th>
+<th>SB</th>
+<th>AGN</th>
+<th><span class="arithmatex">\(T_{\rm BH\star}\)</span> (K)</th>
+<th><span class="arithmatex">\(\tau_{\rm BL}\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td>87%</td>
+<td>13%</td>
+<td>0</td>
+<td>4800</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>71%</td>
+<td>29%</td>
+<td>0</td>
+<td>4800</td>
+<td>2.5</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>67%</td>
+<td>18%</td>
+<td>15%</td>
+<td>4500</td>
+<td>2.5</td>
+</tr>
+<tr>
+<td>B4</td>
+<td>48%</td>
+<td>32%</td>
+<td>19%</td>
+<td>4200</td>
+<td>2.5</td>
+</tr>
+<tr>
+<td>B5</td>
+<td>33%</td>
+<td>34%</td>
+<td>33%</td>
+<td>3600</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>The BH⋆ is required in all bins (<span class="arithmatex">\(\Delta\)</span>BIC ≥ 132), absorption in B1–B4 (21–476), the AGN in B3–B5 (16–112) and the SB in B1–B2 (&gt; 460) [§7, pp. 13–14]. The fits are preferred over an SB + BH⋆ model attributed to Sun et al. (Tab. A.4 [p. 21]). Across libraries, fractions differ by at most ≈12% and temperatures by ≈300 K [§7, p. 12].</p>
+<ol start="3">
+<li>
+<p><strong>Luminosity and size.</strong> Fig. 13 [p. 11] shows total <span class="arithmatex">\(L_{5100}\)</span> falling from ≈8 to ≈2 × 10⁴³ erg s⁻¹, driven by a factor ≈9 fading of the BH⋆. The AGN luminosity rises from B3 to B5, and the SB stays at ≈0.2–0.4 × 10⁴³. The BH⋆ radius goes from ≈1500 to ≈1100 au [§7, p. 14].</p>
+</li>
+<li>
+<p><strong>Proposed scenario</strong> (schematic Fig. 14 [p. 13]): a buried black-hole star (B1), then an envelope expanding under radiation pressure (B2–B3), then a partially exposed disk with a strong narrow-line region and residual BH⋆ (B4–B5). From bin occupancy, the phases take ≈6±3%, 24±6% and 69±9% of the LRD lifetime [§8, pp. 14–15].</p>
+</li>
+</ol>
+<p>The fitted continuum <span class="arithmatex">\(A_V \le 1.5\)</span> is below what the Balmer decrements imply. The authors take this to favor collisional excitation and radiative transfer over dust as the cause of high H<span class="arithmatex">\(\alpha\)</span>/H<span class="arithmatex">\(\beta\)</span> [§7, p. 13].</p>
+<h4 id="caveats-limitations">Caveats &amp; limitations</h4>
+<p><strong>Stated by the authors:</strong>
+- Bins contain different objects, not one object over time [§8, p. 14].
+- Lifetime fractions assume a complete sample and a constant formation rate along the sequence. The S/N cut probably over-represents B1 [§8, p. 14].
+- The SB age is poorly constrained (only ≲10 Myr is robust). In B3–B5 the SB is degenerate with the AGN, and its luminosity is an upper limit [§8, p. 15; §9, p. 16].
+- Inclination should also play a role [§8, p. 15].</p>
+<p><strong>My own:</strong>
+- Reduced <span class="arithmatex">\(\chi^2\)</span> of 0.16–0.86 suggests the errors are poorly calibrated. Rescaling by these values inflates <span class="arithmatex">\(\Delta\chi^2\)</span>, so the "decisive" BIC values need caution.
+- Stacks hide object-to-object diversity; B1 spans <span class="arithmatex">\(F_{5500N}\)</span> from 5 to 17.5, with σ ≈ 5 [§3.1, p. 4].
+- <span class="arithmatex">\(F_{5500N}\)</span> mixes break depth, BH⋆ temperature, dust and component fractions, so some trends with fit parameters are expected by construction.
+- The SB99 and FSPS grids have only one metallicity [§6.1.1, p. 9], so "metal-poor" is partly imposed.
+- The B2 SB99 fit has <span class="arithmatex">\(\lambda_e\)</span> and <span class="arithmatex">\(w\)</span> at their upper grid limits [§6.1.6, p. 12; Tab. 1].
+- It is unclear how the Sun et al. comparison model was implemented. Their original host was an empirical star-forming template [§6, p. 8], so the test may not rule out their approach.</p>
+<h4 id="assessment">Assessment</h4>
+<p>The new element is mainly the interpretation, supported by a disk component and an explicit Balmer-absorption model; BH⋆ + host decompositions already exist [§6, p. 8]. The line-continuum trends are the more robust part, and several had been reported before [§4, p. 7]. The evolutionary ordering is plausible but not demonstrated: static sequences in host fraction, covering factor or inclination are not quantitatively excluded.</p>
+<p>For your work, this is a useful case of full-spectrum fitting where stellar and non-stellar components are strongly degenerate. A natural follow-up would be per-object hierarchical or simulation-based inference on the 78 spectra, giving posteriors on SB, disk and BH⋆ fractions. That could test whether the five bins are real structure or slices through a continuum. The paper uses no ML.</p>
+<h4 id="code-data">Code &amp; data</h4>
+<ul>
+<li>Spectra: DAWN JWST Archive, https://dawn-cph.github.io/dja/</li>
+<li>Parent catalogue: https://doi.org/10.5281/zenodo.17665942</li>
+<li>This work's table: https://doi.org/10.5281/zenodo.22694532</li>
+<li>Fitting tool <code>lrd-fitter</code>: https://github.com/sureshparekh/LRD-fitting [p. 16]</li>
+</ul>
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.38766&amp;body=Paper%3A%20Evolution%20in%20the%20UV-optical%20spectra%20of%20the%20Little%20Red%20Dots%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.38766&amp;body=Paper%3A%20Evolution%20in%20the%20UV-optical%20spectra%20of%20the%20Little%20Red%20Dots%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<hr />
+<h3 id="2-probing-halo-gas-with-mg-ii-absorption-in-desi-dr1-quasar-spectra">2. Probing halo gas with Mg II absorption in DESI DR1 quasar spectra</h3>
+<p><em>Selim C. Hotinli</em> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.39270">arXiv</a> · <a href="https://arxiv.org/pdf/2612.39270">PDF</a></p>
+<blockquote>
+<p><strong>Why it was picked:</strong> DESI DR1 spectral stacking links Mg II halo gas to galaxy type and recent star formation, relevant to large-survey spectroscopy and quenching. — score <strong>5.8</strong> (you 6/10 · field 5/10)</p>
+</blockquote>
+<p><strong>TL;DR.</strong> Stacking DESI DR1 quasar spectra around BGS, LRG and ELG foreground galaxies, the author detects host-halo Mg II absorption at SNR 12.5–15.3. In BGS, at similar stellar mass and redshift, galaxies with above-median Hα EW show about twice the absorption at 25–100 kpc [Abstract, p. 1; §VI.A, p. 10].</p>
+<h4 id="main-question_1">Main question</h4>
+<p>How is cool (<span class="arithmatex">\(\sim10^4\)</span> K) circumgalactic gas, traced by Mg II <span class="arithmatex">\(\lambda\lambda2796,2803\)</span>, distributed around different galaxy populations, and is it linked to recent star formation at fixed stellar mass [§I, p. 1]? The motivation is that gas accretion can sustain star formation, while feedback-driven winds carry metals outward [§I, p. 1].</p>
+<h4 id="data-method_1">Data &amp; method</h4>
+<ul>
+<li><strong>Foregrounds</strong> [Tab. 1, p. 6]:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Sample</th>
+<th>Redshift range</th>
+<th>Median <span class="arithmatex">\(z\)</span></th>
+<th>Median <span class="arithmatex">\(\log M_\star/M_\odot\)</span></th>
+<th>Galaxies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BGS</td>
+<td>0.3–0.5</td>
+<td>0.36</td>
+<td>11.15</td>
+<td>1.52M</td>
+</tr>
+<tr>
+<td>LRG</td>
+<td>0.4–1.1</td>
+<td>0.75</td>
+<td>11.48</td>
+<td>2.14M</td>
+</tr>
+<tr>
+<td>ELG</td>
+<td>0.8–1.6</td>
+<td>1.16</td>
+<td>9.73</td>
+<td>2.43M</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Backgrounds:</strong> 1,267,379 quasars pass the normalization cuts. Pairs require a <span class="arithmatex">\(0.04c\)</span> separation from the quasar and a window redward of quasar Ly<span class="arithmatex">\(\alpha\)</span> [§IV.B, pp. 6–7].</li>
+<li><strong>Continuum:</strong> a mean quasar template in the quasar rest frame, a per-pair linear sideband correction, and a further linear fit to each stack [§III.A, pp. 3–4].</li>
+<li><strong>Signal:</strong> <span class="arithmatex">\(-\ln\bar F\)</span> integrated over <span class="arithmatex">\(|\Delta v|&lt;2000\)</span> km/s, minus the same for redshift- and coverage-matched random points [Eqs. 6–7, p. 3; §III.B, p. 5]. Errors come from a 256-region jackknife [§III.C, p. 5].</li>
+<li><strong>Model:</strong> projected NFW (one-halo) plus linear-theory two-halo term, fitting two amplitudes and <span class="arithmatex">\(r_s\)</span> [§V, pp. 7–9].</li>
+<li><strong>Star formation split:</strong> FastSpecFit narrow Hα EW, divided at the median within 12 redshift × 20 stellar-mass bins. Zero-EW entries are kept [§IV.D, p. 7].</li>
+</ul>
+<p>This is mean-stacking and parametric fitting; no ML models are described.</p>
+<h4 id="main-results_1">Main results</h4>
+<ol>
+<li>
+<p><strong>Radial profiles.</strong> The main measurement is Fig. 2 [p. 9], showing excess absorption and the one-/two-halo decomposition for all three samples, with amplitudes in Tab. 2 [p. 10].
+   - One-halo amplitudes (25–100 kpc average): <span class="arithmatex">\(0.689\pm0.050\)</span> Å (BGS), <span class="arithmatex">\(0.779\pm0.051\)</span> Å (LRG), <span class="arithmatex">\(0.620\pm0.049\)</span> Å (ELG).
+   - Two-halo SNR: 5.3, 21.0 and 32.3 respectively.
+   - <span class="arithmatex">\(r_s=62\)</span> kpc (BGS) and 107 kpc (LRG). It is unresolved for ELGs, where the fit hits the 1 kpc lower bound [p. 10].</p>
+</li>
+<li>
+<p><strong>LRG vs ELG.</strong> Fig. 3 [p. 11] compares full and redshift-matched samples.
+   - In the full samples, ELGs are stronger at 25–40 kpc (<span class="arithmatex">\(2.48\pm0.29\)</span> vs <span class="arithmatex">\(1.45\pm0.23\)</span> Å). LRGs are stronger at 100–158 kpc, by <span class="arithmatex">\(0.27\pm0.05\)</span> Å [§VI.C, p. 10].
+   - At <span class="arithmatex">\(z\simeq0.91\)</span>, the inner values agree (ELG <span class="arithmatex">\(1.59\pm0.23\)</span>, LRG <span class="arithmatex">\(2.34\pm0.76\)</span> Å). The outer LRG excess persists at <span class="arithmatex">\(0.41\pm0.09\)</span> Å [p. 10].
+   - Median masses still differ greatly (<span class="arithmatex">\(\log M_\star\)</span> of 11.47 vs 9.59), so this does not isolate star formation [p. 11].</p>
+</li>
+<li>
+<p><strong>Hα dependence.</strong> The headline result is Fig. 4 [p. 12], showing radial profiles and stacked line profiles for high and low Hα EW.
+   - At 25–100 kpc: <span class="arithmatex">\(0.912\pm0.088\)</span> vs <span class="arithmatex">\(0.442\pm0.082\)</span> Å, a difference of <span class="arithmatex">\(0.470\pm0.119\)</span> Å [§VI.D, p. 11].
+   - At 100–398 kpc the difference is <span class="arithmatex">\(-0.051\pm0.027\)</span> Å.
+   - Median masses are similar (11.18 vs 11.13).
+   - The difference persists in both halves of <span class="arithmatex">\(D_n(4000)\)</span> (<span class="arithmatex">\(0.52\pm0.18\)</span> and <span class="arithmatex">\(0.51\pm0.17\)</span> Å).
+   - Removing pairs with cataloged individual absorbers leaves <span class="arithmatex">\(0.362\pm0.113\)</span> Å [p. 11].</p>
+</li>
+<li>
+<p><strong>Robustness.</strong> Synthetic-doublet injection recovers 99.8% (LRG subset) and 102.8% (BGS) of the input [§VI.E, p. 12]. Redshift shuffling removes the two-halo signal [p. 13].</p>
+</li>
+</ol>
+<h4 id="caveats-limitations_1">Caveats &amp; limitations</h4>
+<p><strong>Stated by the author:</strong>
+- <strong>Weighting matters.</strong> With equal quasar weights the Hα difference drops to <span class="arithmatex">\(0.24\pm0.14\)</span> Å, and vanishes within errors for strong-break galaxies. Equal weights with continuum SNR <span class="arithmatex">\(\ge3\)</span> recovers <span class="arithmatex">\(0.43\pm0.12\)</span> Å [p. 12].
+- <strong>Interpretation.</strong> Mean absorption cannot separate covering fraction from line strength or give a column density. Twice the absorption need not mean twice the gas, and inflow cannot be distinguished from outflow [p. 3; p. 14].
+- <strong>Unresolved disagreement.</strong> At 0.77–1 Mpc the LRG value is <span class="arithmatex">\(44\pm3\)</span> mÅ, against 27 mÅ from Wu &amp; Li, also using DR1. ELG values near 1 Mpc also exceed those of Wu et al. [p. 13].
+- <strong>Large-scale null test.</strong> The LRG excess at 25–100 Mpc was not initially consistent with zero. It became so (<span class="arithmatex">\(-0.40\pm0.38\)</span> mÅ) with a larger subsample and after subtracting the modelled two-halo contribution [p. 13].</p>
+<p><strong>My own additions:</strong>
+- No AGN removal is described for the Hα split, so "Hα EW" may not purely trace star formation.
+- Fiber EWs probe only the central light, and aperture effects are not quantified.
+- Matching mass and redshift does not control halo mass, central/satellite status, environment or inclination.
+- The injected doublets (0.1 Å at 100 kpc, scaling as <span class="arithmatex">\(1/r_p\)</span>) are weaker than the measured inner signal.</p>
+<h4 id="assessment_1">Assessment</h4>
+<p><em>My view.</em> The novelty is incremental but useful. Related SFR trends already exist, including at fixed mass for DESI ELGs [pp. 2, 13]. What this adds is an Hα-EW comparison for massive BGS galaxies with DR1 statistics, plus a joint one-/two-halo fit.</p>
+<p>The inner-halo enhancement is fairly convincing in sign: roughly <span class="arithmatex">\(4\sigma\)</span> from the quoted difference, and stable to several cuts. The factor of two is less secure given the sensitivity to quasar weighting. The unexplained offset from Wu &amp; Li also deserves attention before using the absolute amplitudes.</p>
+<p>For your work, the natural follow-up is to replace the binary Hα split with full-spectrum-fitting SFHs, metallicities and burst ages for the BGS foregrounds. That would test whether the Mg II excess tracks current SFR, a recent burst or something else. Data-driven quasar continuum models are another possible ML entry point, especially for the noisy sightlines where weighting matters.</p>
+<h4 id="code-data_1">Code &amp; data</h4>
+<p>No code or derived-data links are mentioned. The inputs are DESI DR1 catalogs and spectra, with spectra retrieved through SPARCL [§IV, pp. 5–7]. The author discloses using AI models for code development and manuscript checking, among other tasks [p. 15].</p>
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.39270&amp;body=Paper%3A%20Probing%20halo%20gas%20with%20Mg%20II%20absorption%20in%20DESI%20DR1%20quasar%20spectra%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.39270&amp;body=Paper%3A%20Probing%20halo%20gas%20with%20Mg%20II%20absorption%20in%20DESI%20DR1%20quasar%20spectra%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<hr />
+<h3 id="3-the-formation-and-quenching-of-bulge-prominent-disk-galaxies-in-illustristng">3. The Formation and Quenching of Bulge-Prominent Disk Galaxies in IllustrisTNG</h3>
+<p><em>Jiantong Cui, Min Bao, Qiusheng Gu, Lan Wang, Guangquan Zeng</em> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.38389">arXiv</a> · <a href="https://arxiv.org/pdf/2612.38389">PDF</a></p>
+<blockquote>
+<p><strong>Why it was picked:</strong> Formation and quenching pathways of bulge-prominent disks in TNG address your core quenching interest, though without spectroscopy or ML. — score <strong>5.5</strong> (you 6/10 · field 4/10)</p>
+</blockquote>
+<p><strong>TL;DR.</strong> In TNG100-1, 117 massive quenched disks with dispersion-dominated centres are assigned to three formation channels (53 major mergers, 34 minor/mini mergers, 30 secular), and their quenching is associated with the onset of kinetic-mode black hole (BH) feedback [Abstract, p. 1; §5, p. 16].</p>
+<h4 id="main-question_2">Main question</h4>
+<p>How do quenched disk galaxies with prominent bulges (BPDs) build their present-day structure, and how do they quench [§1, p. 2]? The motivation is observed red spirals: massive ones often have large bulges, old populations and elevated Mgb/⟨Fe⟩, suggesting they are not simply faded blue spirals [§1, p. 2]. The authors treat simulated BPDs as potential <em>kinematic</em> analogs of the bulge-prominent subset [p. 2].</p>
+<h4 id="data-method_2">Data &amp; method</h4>
+<ul>
+<li><strong>Simulation:</strong> TNG100-1 (110.7 Mpc box; baryonic mass resolution <span class="arithmatex">\(1.4\times10^6\,M_\odot\)</span>), with SubLink merger trees [§2.1, p. 3].</li>
+<li><strong>Kinematics:</strong> <span class="arithmatex">\(f_\epsilon\)</span> is twice the mass fraction of stars with circularity <span class="arithmatex">\(\epsilon&lt;0\)</span>, a proxy for the dispersion-supported fraction. It is measured inside and outside the <span class="arithmatex">\(z=0\)</span> stellar half-mass radius, which stays fixed when tracing histories [Eqs. 5–6, p. 4; §3.1, p. 5].</li>
+<li><strong>Sample:</strong> quenched at <span class="arithmatex">\(z=0\)</span> with <span class="arithmatex">\(M_\star(&lt;2r_{1/2})&gt;10^{10.5}\,M_\odot\)</span>. BPDs have <span class="arithmatex">\(f_{\epsilon,\rm in}&gt;0.4\)</span> and <span class="arithmatex">\(f_{\epsilon,\rm out}&lt;0.25\)</span>. The mass-matched controls (117 each) are pure disks (in <span class="arithmatex">\(&lt;0.4\)</span>, out <span class="arithmatex">\(&lt;0.25\)</span>) and spheroids (in <span class="arithmatex">\(&gt;0.4\)</span>, out <span class="arithmatex">\(&gt;0.25\)</span>) [§2.2, pp. 4–5]. The thresholds were set empirically [p. 5].</li>
+<li><strong>Mergers:</strong> major means mass ratio <span class="arithmatex">\(\mu&gt;1/4\)</span>, minor <span class="arithmatex">\(1/10&lt;\mu\le1/4\)</span>, mini <span class="arithmatex">\(\mu\le1/10\)</span>; the histories include <span class="arithmatex">\(\mu&gt;1/30\)</span> [p. 4; p. 5]. The authors compare cold (star-forming) gas fraction, prograde versus retrograde orbit, and mean collision angle (0° is head-on) [§3.2.1, p. 9].</li>
+</ul>
+<h4 id="main-results_2">Main results</h4>
+<p><strong>1. Three routes to a BPD</strong> [Figs. 2–3, pp. 6–7; Fig. 9, p. 16]
+- <strong>Major mergers:</strong> In the Fig. 2 example, <span class="arithmatex">\(f_{\epsilon,\rm in}\)</span> and <span class="arithmatex">\(f_{\epsilon,\rm out}\)</span> jump from about 0.3 to 0.9 and 0.7. By <span class="arithmatex">\(z=0\)</span> they fall to about 0.7 and 0.25. The outer decline comes mainly from newly formed co-rotating stars [§3.1.1, p. 8].
+- <strong>Minor/mini mergers:</strong> These add negligible mass but appear to heat pre-existing stars [§3.1.2, p. 8].
+- <strong>Secular:</strong> The bulge grows gradually within an existing disk. Bars, clumps and cloud scattering are offered as plausible drivers [§3.1.3, pp. 8–9].
+- <strong>Timing:</strong> For the major-merger channel, bulge growth coincides with the merger (median lookback ~8.4 Gyr), but the BPD morphology is established only ~4 Gyr ago. In secular systems both occur ~3.7 Gyr ago [§4.2, pp. 14–15].</p>
+<p><strong>2. Merger properties</strong> [Figs. 4–6, pp. 10–12]
+- Fig. 4 shows that the latest major merger typically raises inner <span class="arithmatex">\(f_\epsilon\)</span> in BPDs with no systematic outer change. Pure disks show little change, and spheroids rise in both regions [p. 11].
+- Mean major-merger cold gas fractions are 24.2% (BPDs), 20.6% (pure disks) and 11.4% (spheroids) [p. 11].
+- More than half of BPD major mergers are retrograde, similar to spheroids, while almost all pure-disk ones are prograde [p. 11].
+- Mean collision angles are 69.0°, 76.1° and 66.5° respectively. BPDs differ from pure disks at just over <span class="arithmatex">\(2\sigma\)</span> and agree with spheroids within <span class="arithmatex">\(1\sigma\)</span> [p. 11].
+- BPD-forming minor/mini mergers, compared with non-forming ones, have angles of 70.2° vs. 78.3° (<span class="arithmatex">\(&gt;2\sigma\)</span>), retrograde fractions of ~50% vs. ~20%, and gas fractions of 19% vs. 14% [§3.2.2, p. 12].</p>
+<p><strong>3. Quenching</strong> [Figs. 7–8, pp. 14–15]
+- In BPDs, kinetic feedback takes over around 7 Gyr lookback. The central cold gas is then depleted in ~1 Gyr while sSFR drops [§4.1, p. 13].
+- Pure disks start losing central gas <em>before</em> the kinetic switch [p. 13].
+- Median (mean) green-valley crossing times are 0.46 (1.32) Gyr for BPDs, 0.25 (1.01) for spheroids and 2.32 (2.50) for pure disks [p. 13].
+- Mean quenching lookback times are 6.12, 7.31 and 4.66 Gyr respectively [pp. 13–14].</p>
+<p><strong>4. Mergers need not trigger quenching directly.</strong> In the major-merger channel, the median merger (~8.4 Gyr ago) precedes the kinetic switch (~5.8 Gyr ago). The authors suggest an indirect influence through BH fuelling [p. 16].</p>
+<h4 id="caveats-limitations_2">Caveats &amp; limitations</h4>
+<p><strong>Stated by the authors</strong>
+- Comparisons of quenching timescales with other studies are only qualitative because definitions and selections differ [p. 14].
+- The BPDs cannot be directly identified with observed red spirals or S0s [p. 16].
+- The delayed morphology epoch may partly reflect the kinematic criteria used [p. 14].</p>
+<p><strong>My own flags</strong>
+- I find no quantitative rule for assigning galaxies to the three channels, or for labelling a minor merger "BPD-forming".
+- The secular mechanisms (bars, clumps) are not tested.
+- The BPD vs. pure-disk gas fraction difference (24.2% vs. 20.6%) looks marginal. The quoted <span class="arithmatex">\(&gt;3\sigma\)</span> appears to refer to spheroids.
+- The median BPD crossing time of 0.46 Gyr sits awkwardly with "approximately 50%" finishing within 1 Gyr [p. 13].
+- 27 of 53 major mergers are said to be at <span class="arithmatex">\(z&lt;1\)</span> [p. 8], yet the median lookback is ~8.4 Gyr [p. 14]. By my estimate <span class="arithmatex">\(z=1\)</span> is slightly under 8 Gyr, so these seem inconsistent.
+- The conclusions give crossing times by channel (~1 Gyr for merger-driven, &gt;2 Gyr for secular) [p. 17], but the results text and Fig. 8 do not quantify this split.
+- I see no central/satellite separation or resolution test.</p>
+<h4 id="assessment_2">Assessment</h4>
+<p>This is a useful, incremental census that extends earlier TNG work on massive disks (e.g. Zeng et al. 2021) by splitting inner and outer kinematics. The inner-bulge response to major mergers is the most convincing part. The orbital story is weaker as an explanation of what makes a BPD: retrograde fraction and collision angle look like those of spheroid progenitors, leaving gas fraction as the main reported difference. The link to kinetic feedback is a timing association in a model where that mode is already known to quench massive centrals.</p>
+<p>For your work, the natural follow-up is testing the channels with spectra. The paper invokes observed age and abundance trends but shows no ages, metallicities or α-abundances for its BPDs. Extracting inner and outer star formation histories from TNG particles, forward-modelling MaNGA-like spectra and checking whether full-spectrum fitting or simulation-based inference can separate the three channels would be a concrete project.</p>
+<h4 id="code-data_2">Code &amp; data</h4>
+<p>No code or derived-data links are given. The paper uses the public IllustrisTNG data [Acknowledgments, p. 17].</p>
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.38389&amp;body=Paper%3A%20The%20Formation%20and%20Quenching%20of%20Bulge-Prominent%20Disk%20Galaxies%20in%20IllustrisTNG%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.38389&amp;body=Paper%3A%20The%20Formation%20and%20Quenching%20of%20Bulge-Prominent%20Disk%20Galaxies%20in%20IllustrisTNG%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<hr />
+<h2 id="also-worth-a-look">Also worth a look</h2>
+<h3 id="4-romanxyz-iv-witnessing-the-assembly-of-a-protocluster-complex-at-cosmic-noon-with-roman-grism-spectroscopy">4. RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy</h3>
+<p><em>Zheng Ma, Yongda Zhu, Eiichi Egami, Xiaohui Fan, Junyu Zhang, Jiani Ding et al.</em> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.37915">arXiv</a> · <a href="https://arxiv.org/pdf/2612.37915">PDF</a></p>
+<p>Roman commissioning grism spectra reveal a concentration of emission-line galaxies at <span class="arithmatex">\(z=1.41\)</span> in the Euclid Deep Field North, with 20 members within 2 cMpc and 108 within 10 cMpc. It links previously known radio-galaxy and quiescent-galaxy overdensities into one assembling protocluster complex, with a broad-line AGN fraction about four times the field value.</p>
+<p><strong>Why you might care:</strong> An early test of Roman slitless spectroscopy, and a single structure containing star-forming, quiescent and AGN populations is a natural laboratory for environmental quenching at cosmic noon. <small>(score <strong>5.2</strong> (you 5/10 · field 6/10))</small></p>
+<details><summary>Abstract</summary>
+
+We report the discovery of a previously unrecognized dense concentration of emission-line galaxies at $z=1.41$ in the Euclid Deep Field North using Roman commissioning grism spectra. The core, OD1.4, contains 20 emission-line galaxies within a projected radius of 2 cMpc and lies within a larger structure containing 108 Roman members within 10 cMpc. Two neighboring density peaks coincide with the previously known concentration around the powerful radio galaxy 7C 1756+6520 and the quiescent galaxy candidates in EDF-N 8. These three peaks trace different galaxy populations within the complex, which also hosts seven spectroscopically confirmed active galactic nuclei, including four quasars. The broad-line AGN fraction among its Roman members is about four times the field value. Simulated structures with similar galaxy counts in the core typically grow into clusters with halo masses above $10^{14} M_\odot$ by $z=0$. By uncovering its core, Roman reveals how the previously known radio and quiescent concentrations fit into the larger structure of an assembling protocluster complex at cosmic noon. Future Roman surveys will provide a more comprehensive view of protocluster assembly across different environments.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.37915&amp;body=Paper%3A%20RomanXYZ%20IV.%20Witnessing%20the%20Assembly%20of%20a%20Protocluster%20Complex%20at%20Cosmic%20Noon%20with%20Roman%20Grism%20Spectroscopy%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.37915&amp;body=Paper%3A%20RomanXYZ%20IV.%20Witnessing%20the%20Assembly%20of%20a%20Protocluster%20Complex%20at%20Cosmic%20Noon%20with%20Roman%20Grism%20Spectroscopy%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="5-ultra-high-z-jwst-galaxy-candidates-redshift-prior-and-likelihood-choices-in-photometric-selection">5. Ultra-high-z JWST galaxy candidates: Redshift prior and likelihood choices in photometric selection</h3>
+<p><em>Sandeep Haridasu, Giovanni Gandolfi, Andrea Lapi</em> · <code>astro-ph.GA</code> · <code>astro-ph.CO</code> · <a href="https://arxiv.org/abs/2612.39326">arXiv</a> · <a href="https://arxiv.org/pdf/2612.39326">PDF</a></p>
+<p>The paper tests how redshift priors and the treatment of faint fluxes affect photometric <span class="arithmatex">\(z\gtrsim15\)</span> JWST candidates, using eleven candidates and ten spectroscopic controls with EAZY and GalaPy. With measured fluxes, only two of eleven candidates (EAZY) have <span class="arithmatex">\(P_a\ge0.5\)</span> under the scale-factor prior, rising to five robust ones if faint fluxes are set to zero.</p>
+<p><strong>Why you might care:</strong> A concrete lesson in how priors and likelihood choices drive inferred galaxy properties, with a simple <span class="arithmatex">\([P_a,P_z]\)</span> diagnostic you could reuse in SED fitting or SBI. <small>(score <strong>5.0</strong> (you 5/10 · field 5/10))</small></p>
+<details><summary>Abstract</summary>
+
+The most extreme JWST galaxy candidates, at photometric redshifts $z\gtrsim15$, are often selected from multimodal redshift posteriors in which a Lyman-break solution competes with lower-redshift alternatives. We quantify how the redshift prior and the treatment of faint fluxes affect the probability of a high-redshift solution, and we propose a diagnostic of the prior dependence that needs no astrophysical population prior. We compare priors uniform in redshift $z$ and in the scale factor $a=1/(1+z)$, the latter requiring no arbitrary upper redshift cut. We analyse eleven photometric candidates from the literature at $z\simeq15$-$32$ and ten spectroscopic controls, with template fits in EAZY and with physical SED fits in GalaPy. In the EAZY analyses we compare three treatments of the faint fluxes ($|S/N|<2$), with these fluxes used as measured, set to zero at their measured uncertainty or omitted. The change of prior multiplies the posterior odds by $k\simeq[(1+z_{\rm low})/(1+z_{\rm high})]^2\simeq0.01$-$0.18$. For the family $\pi_n(z)\propto(1+z)^{-n}$ with $0\le n\le2$, the high-redshift probability decreases monotonically, and the probabilities under the two priors, $P_a$ and $P_z$, therefore bound it from below and above for a given likelihood. With measured fluxes, two of eleven candidates in EAZY and one of ten in GalaPy have $P_a\ge0.5$. Setting faint fluxes to zero brings the F200W-dropouts close to the probabilities of their discovery analysis and raises the number of robust candidates in EAZY from two to five. We recommend reporting $[P_a,P_z]$, the competing redshift solution, and how faint fluxes enter the likelihood for every new photometric candidate, as a guide for spectroscopic follow-up. A robust classification is still conditional on the adopted SED and noise models, as illustrated by CEERS-93316, a robust false positive in both EAZY and GalaPy analyses. (Abridged)
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.39326&amp;body=Paper%3A%20Ultra-high-z%20JWST%20galaxy%20candidates%3A%20Redshift%20prior%20and%20likelihood%20choices%20in%20photometric%20selection%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.39326&amp;body=Paper%3A%20Ultra-high-z%20JWST%20galaxy%20candidates%3A%20Redshift%20prior%20and%20likelihood%20choices%20in%20photometric%20selection%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="6-a-two-billion-solar-mass-black-hole-in-a-changing-look-little-red-dot">6. A two billion solar mass black hole in a changing look little red dot</h3>
+<p><em>Mainak Singha, Yurina Nakazato, Fran\c{c}oise Combes, Wei Leong Tee</em> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.38301">arXiv</a> · <a href="https://arxiv.org/pdf/2612.38301">PDF</a></p>
+<p>The authors report the onset of broad H<span class="arithmatex">\(\alpha\)</span> in a little red dot at <span class="arithmatex">\(z=5.580\)</span>, which brightened sixteenfold between 2023 and 2025 and then faded rapidly in the red wing, faster than electron-scattering clouds could respond. Joint modelling of line profile and variability gives a black-hole mass of <span class="arithmatex">\(1.8\times10^9\,M_\odot\)</span>, nine times the host stellar mass.</p>
+<p><strong>Why you might care:</strong> If it holds up, it challenges the electron-scattering route to much lower LRD black-hole masses; check how robust the variability evidence and the host stellar mass are. <small>(score <strong>4.8</strong> (you 4/10 · field 7/10))</small></p>
+<details><summary>Abstract</summary>
+
+The James Webb Space Telescope revealed compact red galaxies known as little red dots (LRDs), whose broad Balmer lines implied black-hole masses mostly in the range 10^6-10^8 solar masses. Electron scattering in dense gas can broaden these lines without rapid gas motion, lowering the inferred masses by about two orders of magnitude. Line variability can distinguish scattering from rapid gas motion. Here we report the onset of broad H-alpha emission in CAPERS-COS 105080 (hereafter Carmine), an LRD at z=5.580 with a V-shaped continuum. Between 2023 and 2025, broad H-alpha brightened sixteenfold while the ultraviolet continuum remained steady. The line had a full width at half maximum of 35,000 km/s and the Balmer decrement was H-alpha/H-beta > 25. The flux in the filter sampling the red wing then fell at least 6.9-fold within 55 rest-frame days, faster than scattering clouds that reproduce the line profile can respond. Joint modelling of the line profile and variability, incorporating the empirical radius-luminosity relation, yielded a black-hole mass of 1.8 x 10^9 solar masses, nine times the stellar mass of its host galaxy. Supermassive black-hole growth had therefore outpaced stellar mass assembly as early as one billion years after the Big Bang.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.38301&amp;body=Paper%3A%20A%20two%20billion%20solar%20mass%20black%20hole%20in%20a%20changing%20look%20little%20red%20dot%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.38301&amp;body=Paper%3A%20A%20two%20billion%20solar%20mass%20black%20hole%20in%20a%20changing%20look%20little%20red%20dot%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="7-a-search-for-candidate-galactic-outflows-the-case-study-of-abell-2199">7. A Search for Candidate Galactic Outflows: The Case Study of Abell 2199</h3>
+<p><em>Chandan Watts, Sudhanshu Barway, Mousumi Das, Michael Hilker, Francoise Combes</em> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.39418">arXiv</a> · <a href="https://arxiv.org/pdf/2612.39418">PDF</a></p>
+<p>Spatially resolved MaNGA data are used to search for ionized outflows in 41 galaxies of the cluster Abell 2199, of which 22 show a broad H<span class="arithmatex">\(\alpha\)</span> component and are flagged as outflow candidates, with 11 reliable measurements. Outflow velocities and asymmetries increase from star-forming to composite to AGN hosts.</p>
+<p><strong>Why you might care:</strong> A MaNGA line-profile analysis relevant to quenching in clusters, though it is a small single-cluster case study with no matched field sample. <small>(score <strong>4.5</strong> (you 5/10 · field 3/10))</small></p>
+<details><summary>Abstract</summary>
+
+We present a study of candidate galactic outflows, driven by either active galactic nuclei (AGN) or stellar feedback in the galaxy cluster environment. Our analysis focuses on the non-relaxed galaxy cluster Abell 2199, which provides a dynamic environment to search for and characterize candidate galactic outflows and explore their possible connection to galaxy evolution. We utilize spatially resolved SDSS-MaNGA data to investigate disturbed ionized gas in 41 cluster member galaxies, selected from 102 MaNGA galaxies that themselves are a subset of 578 known cluster members. We further identify significant line-profile asymmetries and a broad H$\alpha$ emission component to refine the sample of candidate galactic outflows. We measure the asymmetry parameter ($W_{90}$) and the broad H$\alpha$ velocity width ($W_{80}$) to characterize their kinematic properties. Among the 41 galaxies, 35 show significant asymmetries, 22 exhibit a broad H$\alpha$ component and are identified as candidate galactic outflows, and 11 have reliable outflow measurements. Our analysis suggests that AGN activity is more prominent toward the cluster core, with outflow velocities and asymmetries increasing systematically from star-forming to composite to AGN-host galaxies. Additionally, we identify a population of anticorrelation galaxies that predominantly exhibit LINER-like characteristics, consistent with low momentum ionization of the surrounding medium. These results provide a case study of candidate galactic outflows in the dynamically active environment of Abell 2199. A larger sample of clusters, together with a mass- and morphology-matched field sample, will be required to establish the influence of the cluster environment on galactic outflows.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.39418&amp;body=Paper%3A%20A%20Search%20for%20Candidate%20Galactic%20Outflows%3A%20The%20Case%20Study%20of%20Abell%202199%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.39418&amp;body=Paper%3A%20A%20Search%20for%20Candidate%20Galactic%20Outflows%3A%20The%20Case%20Study%20of%20Abell%202199%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="8-testing-general-relativity-inside-massive-galaxies-with-resolved-stellar-kinematics-and-the-first-euclid-strong-lenses">8. Testing general relativity inside massive galaxies with resolved stellar kinematics and the first Euclid strong lenses</h3>
+<p><em>Jing-Zhao Qi, Xin Zhang</em> · <code>astro-ph.CO</code> · <code>astro-ph.GA</code> · <code>gr-qc</code> · <a href="https://arxiv.org/abs/2612.38368">arXiv</a> · <a href="https://arxiv.org/pdf/2612.38368">PDF</a> · <em>cross</em></p>
+<p>General relativity is tested inside massive galaxies by comparing lensing and dynamical masses for SLACS/SL2S lenses and Euclid lens candidates with DESI and SDSS spectroscopy. The result for power-law deflectors, <span class="arithmatex">\(\gamma_{\rm PPN}=0.927^{+0.065}_{-0.058}\)</span> (stat) <span class="arithmatex">\(\pm0.044\)</span> (sys), is consistent with GR but depends on the assumed orbital anisotropy.</p>
+<p><strong>Why you might care:</strong> Shows how DESI/SDSS spectroscopy and resolved stellar kinematics of massive galaxies feed into lensing mass tests, including spectroscopic calibration systematics. <small>(score <strong>4.2</strong> (you 4/10 · field 5/10))</small></p>
+<details><summary>Abstract</summary>
+
+General relativity predicts that light and slowly moving matter respond to the same gravitational potential. It is confirmed to a few parts in $10^5$ in the Solar System but only at the 4-10% level inside galaxies, where earlier tests relied on simplified stellar dynamics. Here we analyse 50 SLACS and SL2S strong lenses, 12 with spatially resolved stellar kinematics, and 228 lens candidates from the first Euclid catalogue with DESI and SDSS spectroscopy. Our hierarchical analysis includes axisymmetric corrections to spherical Jeans models, line-of-sight structure and spectroscopic calibration. The data measure the ratio of lensing to dynamical mass, $(1+\gamma_{\rm PPN})/(2\lambda_{\rm int})=0.964^{+0.033}_{-0.029}$ (statistical) $\pm0.022$ (systematic), with $\lambda_{\rm int}$ the internal mass sheet of the lenses. For pure power-law deflectors this gives a post-Newtonian parameter $\gamma_{\rm PPN}=0.927^{+0.065}_{-0.058}$ (statistical) $\pm0.044$ (systematic), consistent with general relativity. This holds for constant orbital anisotropy, whereas Osipkov-Merritt anisotropy, disfavoured with $\Delta\ln L=3.8$, gives $1.07\pm0.07$. If general relativity holds, the same ratio corresponds to an internal mass sheet that would raise the Hubble constant inferred from power-law models of similar time-delay lenses by $4\pm4$%. The resolved kinematics carry the constraint, and the Euclid lenses test its consistency. Integral-field follow-up of 100 Euclid lenses would reduce the statistical error below the systematic error.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.38368&amp;body=Paper%3A%20Testing%20general%20relativity%20inside%20massive%20galaxies%20with%20resolved%20stellar%20kinematics%20and%20the%20first%20Euclid%20strong%20lenses%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.38368&amp;body=Paper%3A%20Testing%20general%20relativity%20inside%20massive%20galaxies%20with%20resolved%20stellar%20kinematics%20and%20the%20first%20Euclid%20strong%20lenses%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="9-the-catalogue-of-clusters-associations-and-tidal-streams-i-an-initial-catalogue-of-clusters-in-gaia-dr4">9. The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4</h3>
+<p><em>Emily L. Hunt, Alena Rottensteiner, Cameren Swiggum, Anna Beer, Lilly A. Kormann, Laxman Kanagaratnam et al.</em> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.39517">arXiv</a> · <a href="https://arxiv.org/pdf/2612.39517">PDF</a></p>
+<p>A new clustering algorithm applied to a billion Gaia DR4 stars yields a catalogue of 12495 star clusters and streams, including 3705 candidate new open clusters (1060 high-quality). It also recovers clusters in the Magellanic Clouds and several Local Group galaxies, with public membership lists.</p>
+<p><strong>Why you might care:</strong> A large homogeneous cluster sample could serve as a calibration and validation set for stellar population models. <small>(score <strong>4.2</strong> (you 3/10 · field 8/10))</small></p>
+<details><summary>Abstract</summary>
+
+Star clusters, stellar streams, and associations are a cornerstone of stellar and galactic astrophysics. From tracing galaxy structure to calibrating stellar physics, accurate cluster catalogues are essential to underpin a multitude of core science. In this work, we present a catalogue of 12495 star clusters and streams created from Gaia DR4. We introduce and apply a novel clustering algorithm with significantly improved noise rejection statistics to a billion stars, including applying a new parallax scaling technique that dramatically improves our detection of distant clusters. Within the local kpc, our catalogue contains a wealth of associations, open clusters, and disk streams. At greater distances, we recover 167 Milky Way globular clusters with membership lists down to G=20, and discover 3705 candidate new open clusters, 1060 of which are in our recommended high-quality sample. Combined with the astrometric precision of Gaia DR4, our catalogue is particularly well-suited to tracing Galactic structure. Further out across the void, and despite our original target only being the Milky Way, we recover 356 clusters in the LMC and SMC, 74 of which are likely globular clusters. We recover seven globular clusters associated with the Sagittarius dwarf, 25 Local Group dwarf galaxies, and 21 galaxies in Gaia data. All membership lists and basic cluster parameters are public and ready for use by the community. Our catalogue presents a new, homogeneous, Gaia-era view of the stellar populations not just in the Milky Way, but across the Local Group. This paper is the first in a planned Catalogue of Clusters, Associations, and Tidal Streams (CCATS) paper series that will utilise upcoming datasets to expand and solidify the local cluster, stream, and association populations.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.39517&amp;body=Paper%3A%20The%20catalogue%20of%20clusters%2C%20associations%2C%20and%20tidal%20streams.%20I.%20An%20initial%20catalogue%20of%20clusters%20in%20Gaia%20DR4%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.39517&amp;body=Paper%3A%20The%20catalogue%20of%20clusters%2C%20associations%2C%20and%20tidal%20streams.%20I.%20An%20initial%20catalogue%20of%20clusters%20in%20Gaia%20DR4%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="10-updated-starhorse-results-for-gaia-dr3-stars-sharper-maps-of-the-inner-milky-way-and-beyond">10. Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond</h3>
+<p><em>Arman Khalatyan, Friedrich Anders, Cristina Chiappini, Anna B. A. Queiroz, Samir Nepal, Guilherme Limberg</em> · <code>astro-ph.SR</code> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.38859">arXiv</a> · <a href="https://arxiv.org/pdf/2612.38859">PDF</a> · <em>cross</em></p>
+<p>The StarHorse Bayesian pipeline is updated to infer <span class="arithmatex">\(T_{\rm eff}\)</span>, <span class="arithmatex">\(\log g\)</span>, [M/H], distances and extinctions for 375 million Gaia DR3 stars down to <span class="arithmatex">\(G=18.5\)</span>, 204 million of them using XP spectra. Calibrations and parallax treatment are improved, and the catalogue is public.</p>
+<p><strong>Why you might care:</strong> A large public set of Bayesian stellar labels that could serve as training or benchmark data for ML on spectra. <small>(score <strong>4.0</strong> (you 3/10 · field 7/10))</small></p>
+<details><summary>Abstract</summary>
+
+Precise and accurate inference of stellar parameters (such as mass, age, metallicity), distances, and extinctions continues to be a bottleneck for Galactic archaeology with big data. In a series of previous papers, we have developed StarHorse, a Bayesian inference framework to infer the joint posterior for stars in the Local Group, given a set of spectro-photo-astrometric observations. We improve our StarHorse pipeline for Gaia DR3, delivering homogeneous stellar parameters, distances, and extinctions down to $G = 18.5$ for over 375 million sources with improved calibrations. We also improve our treatment of the input parallax data, following the considerations of Weiler (2025). The StarHorse Bayesian framework is applied to Gaia DR3 astrometry, BP/RP photometry, and stellar parameters derived from Gaia DR3 BP/RP spectra when available. We provide new $T_{\rm eff}$, $\log g$, [M/H], distances, and extinctions for 375 million stars (204M with XP spectra, 171M without). This updated StarHorse Gaia DR3 catalogue is now publicly available and provides a roadmap for future exploitations of Gaia DR4.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.38859&amp;body=Paper%3A%20Updated%20StarHorse%20results%20for%20Gaia%20DR3%20stars%3A%20Sharper%20maps%20of%20the%20inner%20Milky%20Way%20and%20beyond%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.38859&amp;body=Paper%3A%20Updated%20StarHorse%20results%20for%20Gaia%20DR3%20stars%3A%20Sharper%20maps%20of%20the%20inner%20Milky%20Way%20and%20beyond%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="11-jaxpeakfit-accelerated-multi-peak-fitting-with-jax">11. JaxPeakFit : Accelerated Multi-Peak Fitting with JAX</h3>
+<p><em>Eric Freiermuth, Carlo Seppi, Francesco Boschetto, Peter Wahl, Philippe C. Cattin, Ferda Canbaz</em> · <code>cs.LG</code> · <code>astro-ph.IM</code> · <code>physics.data-an</code> · <a href="https://arxiv.org/abs/2612.38894">arXiv</a> · <a href="https://arxiv.org/pdf/2612.38894">PDF</a> · <em>cross</em></p>
+<p>JaxPeakFit is a JAX-based multi-peak fitter for 1D spectra using automatic differentiation and Adam, supporting Gaussian, Lorentzian and pseudo-Voigt profiles. It matches the accuracy of lmfit and other tools in a fraction of the runtime, fitting 100 peaks in well under a second on suitable hardware.</p>
+<p><strong>Why you might care:</strong> Although aimed at vibrational spectroscopy, the approach could transfer to fast emission-line fitting across large galaxy surveys. <small>(score <strong>3.8</strong> (you 4/10 · field 3/10))</small></p>
+<details><summary>Abstract</summary>
+
+Spectroscopic analysis often relies on fitting peaks to a given spectrum or signal. The number of peaks as well as their overlap can be computationally challenging for regular solvers as the number of degrees of freedom is increasing. This manuscript introduces JaxPeakFit, a Multi-Peak fitting solution, on one-dimensional data, using automatic differentiation and Adam optimizer. The algorithm is built on JAX, a high-performance array computing library for Python, and fits Gaussian, Lorentzian, pseudo-Voigt and split pseudo-Voigt profiles using exact gradients, computed via automatic differentiation. The package further provides features tailored to vibrational spectroscopy, such as peak and shoulder seeding, peak pruning and per-peak parameter bounding. In benchmarks against lmfit, pyMultiFit, and NLSQ, it achieves comparable accuracy and enhanced stability in a fraction of their runtime, on both CPU and GPU. On suitable hardware, a spectrum with 100 peaks is fitted in well under one second, which makes a real-time fitting during acquisition feasible. Moreover, compatibility with float32 ensures hardware acceleration without precision loss even on consumer-grade NVIDIA GPUs.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.38894&amp;body=Paper%3A%20JaxPeakFit%20%3A%20Accelerated%20Multi-Peak%20Fitting%20with%20JAX%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.38894&amp;body=Paper%3A%20JaxPeakFit%20%3A%20Accelerated%20Multi-Peak%20Fitting%20with%20JAX%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="12-strongly-lensed-images-in-galaxy-clusters-from-euclid-dr1-a-gold-sample-for-high-precision-lens-modelling">12. Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling</h3>
+<p><em>Xianghao Ma, Ran Li, Xiaoyue Cao, Yicheng Lai, Dingfeng Huang, Zheng Fang et al.</em> · <code>astro-ph.CO</code> · <a href="https://arxiv.org/abs/2612.39596">arXiv</a> · <a href="https://arxiv.org/pdf/2612.39596">PDF</a></p>
+<p>Multimodal large language models were used to search 33,101 Euclid DR1 cluster fields, followed by grading from six human experts, producing 1,051 strong-lens candidates, 586 potentially new. It recovers 26 of 31 high-probability Euclid Q1 cluster lenses, including all 14 secure ones.</p>
+<p><strong>Why you might care:</strong> A practical example of general-purpose MLLM agents doing survey-scale visual classification, and a source of magnified high-redshift targets for spectroscopy. <small>(score <strong>3.8</strong> (you 3/10 · field 6/10))</small></p>
+<details><summary>Abstract</summary>
+
+We present a catalogue of 1,051 strong gravitational lens candidates identified in a search of 33,101 galaxy cluster fields in Euclid Data Release 1 (DR1), forming a gold sample for strong-lensing modelling. Based on the lensing morphology and the mass scale of the dominant deflector, we classify 451 candidates as galaxy-scale (Ga) lenses in cluster environments; the remaining 600 comprise 429 compact cluster-scale (cCL) and 171 extended cluster-scale (eCL) lenses. Of the full sample, 586 candidates (55.8%) are potentially new discoveries in Euclid imaging. To build the sample, we used general-purpose multimodal large language models (MLLMs) to search the fields of previously catalogued optical, X-ray and Sunyaev--Zel'dovich (SZ) clusters. The search proceeded in two stages: first, GPT-6.2-Sol scored each image cutout by direct inference; then, a team of GPT-6.2-Astra agents re-examined the high-scoring fields at native resolution to reject features that mimic strong lensing. Six human experts independently graded the retained fields, assigning Grade A to 719 and Grade B to 332 of them. Among the Euclid Q1 strong-lensing clusters in our search fields, we recover 26 of the 31 systems with lensing probability $P_{\mathrm{lens}} \geq 0.8$ (83.9%), and all 14 secure systems ($P_{\mathrm{lens}} = 1$) are recovered as Grade A. These recovery rates indicate a high completeness for clusters hosting high-quality lensed images. The catalogue provides a large sample for cluster mass modelling and for studies of gravitationally magnified high-redshift galaxies.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.39596&amp;body=Paper%3A%20Strongly%20Lensed%20Images%20in%20Galaxy%20Clusters%20from%20Euclid%20DR1%3A%20A%20Gold%20Sample%20for%20High-Precision%20Lens%20Modelling%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.39596&amp;body=Paper%3A%20Strongly%20Lensed%20Images%20in%20Galaxy%20Clusters%20from%20Euclid%20DR1%3A%20A%20Gold%20Sample%20for%20High-Precision%20Lens%20Modelling%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="13-infall-outflow-interactions-govern-evolution-of-little-red-dots">13. Infall-outflow interactions govern evolution of little red dots</h3>
+<p><em>Jian-Min Wang, Jia-Qi Feng, Yan-Rong Li, Hao Zhang, Yu-Yang Songsheng, Yu Zhao et al.</em> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.39098">arXiv</a> · <a href="https://arxiv.org/pdf/2612.39098">PDF</a></p>
+<p>Using the largest sample of little red dots, the authors find correlations among electron-scattering velocity, absorption-trough shift and UV luminosity, with two distinct populations. They propose an infall-outflow interaction model whose evolutionary tracks reproduce these relations and explain the exponential line profiles and UV continuum.</p>
+<p><strong>Why you might care:</strong> Offers a scattering-based picture of LRD broad lines that is worth reading against the Carmine variability result (2612.38301) in today's list. <small>(score <strong>3.2</strong> (you 3/10 · field 4/10))</small></p>
+<details><summary>Abstract</summary>
+
+Despite intensive investigations, the JWST-discovered little red dots (LRDs) remain growing puzzles as to their physical nature including the origins of UV continuum and exponential profiles of broad Balmer lines, the prevalence of absorption features in these lines and non-detection of variations. Here we report three correlations among the scattering velocities (${V}_{\!{\rm e}}$) obtained from the profiles, absorption trough shifts ($V_{\rm shift}$), and rest-frame ultraviolet continuum luminosity ($L_{\rm UV}$) in the largest sample of LRDs. In the $V_{\rm shift}-{V}_{\!{\rm e}}$ plane, there are two distinct populations, both exhibiting their own correlations, together pointing to an association between absorber dynamics and origins of the exponential profiles. A canonical model of infall-outflow interacting system (IOIS) formed during collapse of primordial clouds is developed to explain the correlations. The model shows horseshoe-shaped and horn-shaped evolutionary tracks which are in agreement with the observed $V_{\rm shift}-{V}_{\!{\rm e}}$ and $V_{\rm shift}-L_{\rm UV}$ planes. Moreover, we show that warm electrons produced by the IOIS play dual roles in formation of the exponential profiles and yields of prominent UV continuum. We draw a conclusion that the evolution of LRDs is governed by the competition between stellar outflow-feedback from galactic centers and the collapse-driven infall of primordial clouds.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.39098&amp;body=Paper%3A%20Infall-outflow%20interactions%20govern%20evolution%20of%20little%20red%20dots%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.39098&amp;body=Paper%3A%20Infall-outflow%20interactions%20govern%20evolution%20of%20little%20red%20dots%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="14-gfmpfe-inferring-supermassive-black-hole-binary-parameters-from-simulated-space-based-detector-data-with-gaps">14. GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps</h3>
+<p><em>Kai Kuang, Bo Liang, Minghui Du, Wei Bian, Peng Xu, Ziren Luo</em> · <code>astro-ph.IM</code> · <a href="https://arxiv.org/abs/2612.38481">arXiv</a> · <a href="https://arxiv.org/pdf/2612.38481">PDF</a></p>
+<p>A gap-aware flow-matching posterior estimator is trained to infer supermassive black hole binary parameters from simulated space-based gravitational-wave data with random gaps. It achieves correct coverage for all eleven parameters over 1000 events and, in a test case, constrains some parameters more tightly than a gap-agnostic MCMC.</p>
+<p><strong>Why you might care:</strong> Putting the observing window into the simulator is an SBI trick that transfers directly to spectra with masked pixels or variable wavelength coverage. <small>(score <strong>3.2</strong> (you 3/10 · field 4/10))</small></p>
+<details><summary>Abstract</summary>
+
+The gravitational-wave signal of a supermassive black hole binary (SMBHB) stays in the band of space-based detectors for days to months, whereas scheduled maintenance and unscheduled outages are expected every few days, so it will often contain gaps. This science requires reliable inference from gapped data, yet standard Markov chain Monte Carlo (MCMC) analyses applied directly to such data can give inaccurate or even biased parameters. We present gap-aware flow matching posterior estimation (GFMPFE), trained on simulations with a protected merger whose observations each carry a random noise realization and a random observing window, so the network learns how varying gap patterns affect the data. For a Taiji-like constellation, probability--probability tests over 1000 simulated events confirm correct posterior coverage for all eleven parameters, with Kolmogorov--Smirnov $p$-values of 0.21--0.85. For a binary at $z\approx7.5$ with a signal-to-noise ratio of 547, we compare full-band GFMPFE, including merger and ringdown, with a standard MCMC using a gap-agnostic Whittle likelihood on every eighth frequency bin below 5~mHz. Both recover all eleven parameters within two standard deviations; GFMPFE constrains the mass ratio and ecliptic latitude 4.9 and 2.4 times more tightly and, in this realization, lies closer to the injected coalescence time, distance, and sky position, while the MCMC better constrains the chirp mass. As the window enters only through the simulator, the approach extends to inference from other gapped time series, such as other gravitational-wave sources, pulsar timing arrays, and time-domain astronomy.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.38481&amp;body=Paper%3A%20GFMPFE%3A%20inferring%20supermassive%20black%20hole%20binary%20parameters%20from%20simulated%20space-based%20detector%20data%20with%20gaps%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.38481&amp;body=Paper%3A%20GFMPFE%3A%20inferring%20supermassive%20black%20hole%20binary%20parameters%20from%20simulated%20space-based%20detector%20data%20with%20gaps%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="15-jwst-weak-lensing-analysis-pipeline-jewels-and-its-application-to-seven-galaxy-clusters-imaged-for-the-pearls-and-uncover-surveys">15. JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys</h3>
+<p><em>Miriam Golubchik, Ron Peled, Adi Zitrin, Rogier A. Windhorst, Rafael Ortiz III, Anton M. Koekemoer et al.</em> · <code>astro-ph.CO</code> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.39760">arXiv</a> · <a href="https://arxiv.org/pdf/2612.39760">PDF</a> · <em>cross</em></p>
+<p>A public Kaiser &amp; Squires weak-lensing pipeline for JWST imaging is presented, tested on Abell 2744 and simulations and applied to six further clusters. The mass maps broadly follow the cluster light and agree with previous lensing analyses where available.</p>
+<p><strong>Why you might care:</strong> Mainly useful if you need cluster mass maps as environmental context for galaxy studies; it involves no spectroscopy in the abstract. <small>(score <strong>2.8</strong> (you 2/10 · field 5/10))</small></p>
+<details><summary>Abstract</summary>
+
+JWST provides unprecedented weak lensing (WL) capability for studying galaxy clusters. Here we present an optimised pipeline that inverts JWST image distortions into a model-independent map of the projected matter distribution using the Kaiser & Squires technique. The pipeline is particularly well suited to JWST imaging, whose high angular resolution enables more accurate shape measurements, while its depth allows a larger population of faint background sources to be used for the analysis, enhancing the WL signal. As a proof-of-concept we tested our pipeline on the well-studied Abell 2744 galaxy cluster in UNCOVER data and then applied it to six other clusters imaged with NIRCam as part of the PEARLS survey: MACS J0416.1$-$2403, MACS J1149.5+2223, El Gordo, RM J121218.5+273255.1, PLCK G165.7+67.0, and CLIO. The resultant mass maps broadly follow the light distribution of the clusters, as well as previous lensing analyses where they exist, showing that the signal is well recovered - a conclusion also verified by running the pipeline on simulated data. The pipeline is made publicly available and can be easily used for future studies of galaxy clusters with JWST or in wide sky surveys such as those anticipated from the Nancy Grace Roman Space Telescope.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.39760&amp;body=Paper%3A%20JWST%20weak-lensing%20analysis%20pipeline%20%28JEWELS%29%20and%20its%20application%20to%20seven%20galaxy%20clusters%20imaged%20for%20the%20PEARLS%20and%20UNCOVER%20surveys%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.39760&amp;body=Paper%3A%20JWST%20weak-lensing%20analysis%20pipeline%20%28JEWELS%29%20and%20its%20application%20to%20seven%20galaxy%20clusters%20imaged%20for%20the%20PEARLS%20and%20UNCOVER%20surveys%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="16-local-line-dance-tracing-the-local-group-motion-with-the-hubble-flow">16. Local Line Dance: Tracing the Local Group motion with the Hubble Flow</h3>
+<p><em>Jenny Wagner, Igor D. Karachentsev, Alisa A. Popova, David Benisty</em> · <code>astro-ph.GA</code> · <code>astro-ph.CO</code> · <code>astro-ph.IM</code> · <code>astro-ph.SR</code> · <a href="https://arxiv.org/abs/2612.37785">arXiv</a> · <a href="https://arxiv.org/pdf/2612.37785">PDF</a></p>
+<p>Velocities and TRGB distances of isolated galaxies within 5 Mpc are used to model the local Hubble flow. A fit within 2.75 Mpc gives <span class="arithmatex">\(H_0=72.7\pm3.3\)</span> km/s/Mpc and a Local Group mass of <span class="arithmatex">\((2.46\pm0.63)\times10^{12}\,M_\odot\)</span>.</p>
+<p><strong>Why you might care:</strong> Peripheral to your work, though the list of isolated dwarfs lacking accurate velocities may interest anyone planning spectroscopic follow-up. <small>(score <strong>2.5</strong> (you 2/10 · field 4/10))</small></p>
+<details><summary>Abstract</summary>
+
+Observations of radial velocities and Tip-of-the-Red-Giant-Branch-based distances $d < 5$ Mpc from the Local Group barycentre are presented for 78 isolated galaxies. A dozen new isolated dwarf galaxies within this volume are added, which currently lack accurate velocity or distance measurements. We use the 25 galaxies within $d_\mathrm{max}=2.75$ Mpc to obtain a local Hubble Constant of $H_0 = (72.7 \pm 3.3)$ km/s/Mpc, and the total Local-Group mass $M(r_0)=(2.46\pm 0.63) \times 10^{12} M_\odot$ within the zero-velocity radius $r_0$ from a fit to a closed-form analytic model of a sphere embedded in a Friedmann cosmology. The radial velocity dispersion around the Hubble flow is low: $\sigma_\mathrm{v}=(31.1 \pm 3.5)$ km/s. The maximum extent of the Hubble flow $(2.625 \pm 0.125)$ Mpc is consistently found by correlating the orientation change of Local Group's flattened structure with a change to higher $\sigma_\mathrm{v}$ and the LG-membership assignment via the main maximum-tidal-force disturber. The $\sigma_\mathrm{v}$ of isolated galaxies with $d<3.5$ Mpc depends little on their degree of isolation, gas resources, star formation activity, or even the fitting method. No significant bulk velocity is found. Our results show that (i) the precision of $M$ mostly depends on the Hubble diagram around the zero-velocity surface, (ii) the local linear expansion is biased by the attraction from the Council of Giants, (iii) the major infall model yields the most accurate approximation given Andromeda's almost radial infall to the Milky Way (iv) bulk flows can arise due to an incorrect positioning of the barycentre (v) our reconstruction does not require additional dark matter beyond the halos of Milky Way and Andromeda.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.37785&amp;body=Paper%3A%20Local%20Line%20Dance%3A%20Tracing%20the%20Local%20Group%20motion%20with%20the%20Hubble%20Flow%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.37785&amp;body=Paper%3A%20Local%20Line%20Dance%3A%20Tracing%20the%20Local%20Group%20motion%20with%20the%20Hubble%20Flow%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="17-a-spherex-spectral-background-atlas-of-the-roman-galactic-plane-survey-footprint">17. A SPHEREx Spectral Background Atlas of the Roman Galactic Plane Survey Footprint</h3>
+<p><em>Wanggi Lim, Jae Hwan Kang, Keunho Kim</em> · <code>astro-ph.GA</code> · <code>astro-ph.IM</code> · <a href="https://arxiv.org/abs/2612.38508">arXiv</a> · <a href="https://arxiv.org/pdf/2612.38508">PDF</a></p>
+<p>A 100-channel atlas of the 0.75–5 <span class="arithmatex">\(\mu\)</span>m background over the 691 deg<span class="arithmatex">\(^2\)</span> Roman Galactic Plane Survey footprint is built from SPHEREx DR1. The midplane-to-reference contrast changes sign with wavelength, so a good background reference field at one wavelength may be poor at another.</p>
+<p><strong>Why you might care:</strong> A cautionary example for background subtraction in spectroscopic pipelines, but otherwise focused on the Galactic plane. <small>(score <strong>2.5</strong> (you 2/10 · field 4/10))</small></p>
+<details><summary>Abstract</summary>
+
+We present a 100-channel atlas of the local infrared background from 0.75 to 5 $\mu$m across the 691 deg$^2$ wide-field footprint of the Roman Galactic Plane Survey. Using the SPHEREx Data Release 1 Spectral All-Sky Cube, we estimate the background in each channel with a $14^\prime$ median filter and symmetric sigma clipping. We provide the observed intensities and background estimates on a common Galactic grid as spectral cubes and single-channel mosaics. At short wavelengths, the Galactic midplane is generally fainter than the combined reference strips located $1.2^\circ$--$2^\circ$ on either side of the fitted midplane. The median midplane-to-reference intensity ratio rises above unity near 1.5 $\mu$m for the survey as a whole and near 2 $\mu$m toward the bulge. At a fixed wavelength, moving the strips closer to the plane can reverse the sign of the contrast. Thus, a field that closely matches the Galactic background at one wavelength may be a poor reference at another. Our injection tests also show that when a cloud or nebula fills the filter window, the background estimate can include much of the absorption or emission from the source itself. With the atlas, observers can compare the spectra of candidate reference fields across the available channels and assess how the choice of background affects measurements of cloud absorption and nebular emission.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.38508&amp;body=Paper%3A%20A%20SPHEREx%20Spectral%20Background%20Atlas%20of%20the%20Roman%20Galactic%20Plane%20Survey%20Footprint%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.38508&amp;body=Paper%3A%20A%20SPHEREx%20Spectral%20Background%20Atlas%20of%20the%20Roman%20Galactic%20Plane%20Survey%20Footprint%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h3 id="18-the-3-mm-continuum-to-molecular-line-intensity-relation-in-the-galactic-center-with-new-insights-into-the-star-formation-law-by-aces-alma-cmz-exploration-survey">18. The 3-mm continuum-to-molecular line intensity relation in the Galactic Center with new insights into the star formation law by ACES (ALMA CMZ Exploration Survey)</h3>
+<p><em>Yoshiaki Sofue, Steven N. Longmore, Daniel Walker, Adam Ginsburg, Jonathan D. Henshaw, John Bally et al.</em> · <code>astro-ph.GA</code> · <a href="https://arxiv.org/abs/2612.39135">arXiv</a> · <a href="https://arxiv.org/pdf/2612.39135">PDF</a></p>
+<p>ACES ALMA data are used to correlate free-free continuum, tracing star formation, with CS(2-1) emission across the Galactic central molecular zone. Three branches appear, including a forward one with <span class="arithmatex">\(I_{\rm ff}\propto I_{\rm mol}^{2.0}\)</span> consistent with cloud-collision triggering, while 98% of the molecular mass lacks HII regions.</p>
+<p><strong>Why you might care:</strong> Gives a resolved, small-scale view of the star-formation law that may inform how the Schmidt-Kennicutt relation is interpreted in galaxies. <small>(score <strong>2.5</strong> (you 2/10 · field 4/10))</small></p>
+<details><summary>Abstract</summary>
+
+We perform intensity-to-intensity correlation analysis of the 99.0 GHz H40alpha recombination line, 93.7 GHz radio continuum, 98.0 GHz CS(2-1) line, and the emission measure ($EM$), using data from the ALMA central molecular zone (CMZ) Exploration Survey (ACES). Showing linearity with $EM$, we use the 93.7 GHz continuum intensity as the measure of free-free emission from HII regions representing star formation rate (SFR). We construct scatter plots of the Free-free emission-to-CS Molecular line intensity ($I_{\rm ff}$-to-$I_{\rm mol}$) Relation (FMR) for the entire CMZ as well as for individual SF regions and representative molecular clouds. The FMR plot is characterized by three branches with different properties: (A) The forward FMR branch has a positive power-law index of 2, or $I_{\rm ff} \propto I_{\rm mol}^{2.0}$, indicating that the higher the gas column density, the brighter the HII region. This index is consistent with the cloud-collision SF triggering. (B) The inverse FMR branch has a negative index caused by the artifacts of self- and backlight continuum absorption, as well as by the erosion of molecular clouds due to expanding HII regions; and (C) The basic, non-SF molecular region dominates the CMZ, including 98\% of the molecular mass without HII regions. We discuss the implications of the forward SFR branch in the context of molecular star-formation relations in the CMZ and the Schmidt-Kennicutt law in galaxies.
+
+</details>
+
+<p><small><a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20%2B1%202612.39135&amp;body=Paper%3A%20The%203-mm%20continuum-to-molecular%20line%20intensity%20relation%20in%20the%20Galactic%20Center%20with%20new%20insights%20into%20the%20star%20formation%20law%20by%20ACES%20%28ALMA%20CMZ%20Exploration%20Survey%29%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👍 more like this</a> · <a href="https://github.com/eduardo-hartmann/arxiv-digest/issues/new?title=%5Bfeedback%5D%20-1%202612.39135&amp;body=Paper%3A%20The%203-mm%20continuum-to-molecular%20line%20intensity%20relation%20in%20the%20Galactic%20Center%20with%20new%20insights%20into%20the%20star%20formation%20law%20by%20ACES%20%28ALMA%20CMZ%20Exploration%20Survey%29%0A%0A%3C%21--%20Write%20your%20comment%20below%20this%20line%20%28optional%3B%20anything%20you%20write%20here%20is%20read%20by%20the%20agent%29%20--%3E%0A%0A">👎 not for me</a></small></p>
+<h2 id="everything-else-that-was-ranked">Everything else that was ranked</h2>
+<details><summary>20 more papers, by score</summary>
+
+- 2.5 · [Absolute Magnitude Calibration of Blue Horizontal Branch Stars](https://arxiv.org/abs/2612.39136) — Calibrates BHB stars as distance indicators using LAMOST and DESI metallicities, a stellar rather than galaxy study.
+- 2.2 · [Phase Transition Dynamics in The Gaseous Halo I: Conditions for Sustaining a Hot Multi-Phase Medium](https://arxiv.org/abs/2612.37842) — Hydrodynamic study of multiphase halo gas with only a loose link to quenching and no spectroscopy.
+- 2.2 · [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236) — An agentic AI platform for survey science, tangential to your ML-on-spectra work.
+- 2.2 · [PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture](https://arxiv.org/abs/2612.39174) — Delayed-acceptance Bayesian sampling for pulsar timing, only weakly transferable to your inference problems.
+- 2.0 · [Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings](https://arxiv.org/abs/2612.39224) — Quantum ML image encodings for lens finding, imaging rather than spectra.
+- 2.0 · [Measuring the 3D acceleration of a high-velocity star at 0.07 pc from the Galactic Center black hole: constraints on the extended mass distribution and dynamical origins](https://arxiv.org/abs/2612.38363) — Kinematics of a single Galactic Center star constraining extended mass, far from your topics.
+- 2.0 · [IceCube candidate neutrino emitter PKS 1413+135 is gravitationally lensed on pc-scales](https://arxiv.org/abs/2612.39185) — Radio lensing of a blazar and a neutrino candidate, unrelated to your interests.
+- 2.0 · [Sita: an unmixed, very metal-poor polar stream crossing the solar neighbourhood](https://arxiv.org/abs/2612.39716) — Discovery of a metal-poor stellar stream from Gaia kinematics, outside your topics.
+- 1.8 · [Pulsational Stability of Red Supergiants: Metallicity Dependence, New Stability Thresholds, and Implications for Supernova Progenitors](https://arxiv.org/abs/2612.38155) — Red supergiant pulsation modelling with MESA, which is stellar evolution rather than population synthesis.
+- 1.8 · [Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars](https://arxiv.org/abs/2612.39122) — Gaussian-process constraints on the Sgr A* metric, a relativity study outside your area.
+- 1.8 · [Constraining the population of former companions to young neutron stars with Gaia DR4](https://arxiv.org/abs/2612.39520) — Gaia search for former companions of pulsars, unrelated.
+- 1.8 · [The MARTINI platform III. New constraints on the s-process in low-mass AGB progenitors of presolar SiC grains](https://arxiv.org/abs/2612.39066) — AGB s-process models compared with presolar grains, only distantly linked to chemical enrichment.
+- 1.5 · [Spatially Resolved Crowding Bias, Completeness, and Photometric Uncertainty Maps from 2MASS Atlas Images of the Galactic Bulge](https://arxiv.org/abs/2612.37787) — Photometric crowding and completeness maps for 2MASS bulge stars, unrelated to galaxy spectroscopy or ML.
+- 1.5 · [SN 2025ztn: A rapidly rising type IIb supernova with a low ejecta mass](https://arxiv.org/abs/2612.38615) — Single supernova follow-up study, far from your interests.
+- 1.0 · [Photocentric Orbits and Companion Mass Constraints for Galactic Wolf--Rayet Stars from Gaia DR4 Epoch Astrometry](https://arxiv.org/abs/2612.38816) — Wolf-Rayet binary orbits from Gaia astrometry, unrelated to galaxy spectroscopy.
+- 0.8 · [Gamma rays from dark matter annihilation in the triaxial halo of the Milky Way](https://arxiv.org/abs/2612.37796) — Dark matter annihilation gamma-ray morphology, unrelated to your work.
+- 0.8 · [Assessing a Possible Surviving Companion in the Type Ia SNR DEM L71](https://arxiv.org/abs/2612.38016) — Search for a surviving supernova companion in one remnant, unrelated.
+- 0.5 · [A helium nova [HP99]159: Past, Present and Future](https://arxiv.org/abs/2612.38705) — Binary evolution of a helium nova system, unrelated.
+- 0.5 · [A search for aluminum monofluoride towards asymptotic giant branch stars](https://arxiv.org/abs/2612.38899) — Molecular line search in AGB envelopes, unrelated.
+- 0.5 · [Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System](https://arxiv.org/abs/2612.39677) — Simulations of a black hole and fuzzy dark matter soliton binary, unrelated.
+
+</details>
+
+<p><small>Generated 2026-12-24 12:30 UTC by Claude. Summaries can contain mistakes: check the cited pages before relying on a claim.</small></p></main>
+<footer><a href="2026-12-23.html">← 2026-12-23</a><a href="index.html">all</a><a href="2026-12-25.html">2026-12-25 →</a></footer>
+</body></html>
